@@ -1,0 +1,5 @@
+hello world i know the use of w its using to writing a something a new
+ i know i am using a w for writng a file (overwriting)
+ a without overwriting in writing using a new file in append this thing the file have those thing and it is also included therefirst line
+,second line
+, third line
